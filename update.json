@@ -1,7 +1,7 @@
 {
   "packageName": "com.rhinohub.tv",
-  "versionCode": 5,
-  "versionName": "0.5.0",
-  "apkUrl": "https://github.com/scottishreplay-del/Rhub/releases/download/v0.5.0/Rhinohub.apk",
-  "sha256": "e5347158589b8bdd97916c35eaf094b93c50c9b6454fcd0d7251f53fc81947a0"
+  "versionCode": 6,
+  "versionName": "0.6.0",
+  "apkUrl": "https://github.com/scottishreplay-del/Rhub/releases/download/v0.6.0/Rhinohub.apk",
+  "sha256": "ff98e9dec7e33566e95c1b7a50c0d448da6f7ae3c88bfa79c864494a9fb07ebe"
 }
